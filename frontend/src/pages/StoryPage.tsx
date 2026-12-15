@@ -1,8 +1,15 @@
+import { PageIntro } from '../components/ui/PageIntro';
+import { Card } from '../components/ui/Card';
+import { Heading } from '../components/ui/Typography';
+import { brand } from '../config/brand';
+
 export function StoryPage() {
   return (
-    <section className="mx-auto w-full max-w-4xl px-6 py-20">
-      <h1 className="font-display text-4xl sm:text-5xl">Good tea. Great food. Better moments.</h1>
-      <p className="mt-6 text-lg text-white/80">Founded in 2023 by Ragupathi Murugesan, Tea Party is a multi-cuisine vegetarian and non-vegetarian café and restaurant brand.</p>
-    </section>
+    <PageIntro eyebrow="Our story" title="Good tea. Great food. Better moments." description="A place for families, students, working professionals and food lovers to come together.">
+      <div className="tp-grid">
+        <Card><Heading as="h2">Since {brand.founded}</Heading><p>Founded by {brand.founder}, Tea Party is a multi-cuisine vegetarian and non-vegetarian café and restaurant brand.</p></Card>
+        <Card><Heading as="h2">Our concept</Heading><p>Modern, premium, affordable and customer-friendly dining experiences.</p></Card>
+      </div>
+    </PageIntro>
   );
 }

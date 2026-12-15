@@ -20,5 +20,22 @@ Verification gates:
 - [ ] Browser smoke test and reduced-motion test.
 
 The implementation checklist records source files, not successful runtime
-validation. Phase 2 (logo integration and complete design system) follows
-after foundation verification. Higgsfield generation is not authorised yet.
+validation. Phase 2 source implementation is recorded below; foundation runtime checks remain open. Higgsfield generation is not authorised yet.
+
+## Phase 2 — Brand identity and global UI
+Source implementation:
+- [x] Integrate supplied logo and favicon (optimised WebP).
+- [x] Configure local Cinzel and Manrope font dependencies.
+- [x] Reusable buttons, cards and typography.
+- [x] Desktop navigation, mobile disclosure animation and footer.
+- [x] Asset-driven branded loading screen.
+- [x] GSAP page transitions with reduced-motion handling.
+- [x] Responsive CSS, semantic structure and accessibility safeguards.
+- [x] Add automated token contrast tests and browser QA checklist.
+
+Verification gates:
+- [ ] Install dependencies, lint, typecheck, build and run contrast tests locally.
+- [ ] Verify mobile and desktop layout, keyboard, screen reader and motion settings in a browser.
+- [ ] Complete Phase 1 database and Docker runtime tests.
+
+Higgsfield cinematic sequences, full public page functionality and live integrations remain later work. No paid media generation or production deployment performed.

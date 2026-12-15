@@ -1,9 +1,5 @@
-import { Link } from 'react-router-dom';
+import { PageIntro } from '../components/ui/PageIntro';
+import { ButtonLink } from '../components/ui/Button';
 export function NotFoundPage() {
-  return (
-    <section className="mx-auto max-w-xl px-6 py-20 text-center">
-      <h1 className="font-display text-4xl">Page not found</h1>
-      <Link className="mt-6 inline-block underline" to="/">Return home</Link>
-    </section>
-  );
+  return <PageIntro eyebrow="404" title="Page not found" description="This page could not be found."><ButtonLink to="/">Return home</ButtonLink></PageIntro>;
 }
